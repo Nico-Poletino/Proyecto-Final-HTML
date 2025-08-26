@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La Buena Mesa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header>
+        <h1>La Buena Mesa</h1>
+        <img src="LOGO.png" width="350" alt="Logo de La Buena Mesa">
+        <p>Comida casera, sabor real</p>
+        <nav>
+            <a href="#menu" style="margin-right:15px;">Menú</a>
+            <a href="#nosotros" style="margin-right:15px;">Nosotros</a>
+            <a href="#reserva" style="margin-right:15px;">Reservas</a>
+            <a href="ubicacion.html">¿Cómo llegar?</a>
+        </nav>
+    </header><hr>
+
+    <main>
+        <!-- Menú -->
+        <section id="menu">
+            <h2>Menú del Día</h2>
+            <article>
+                <h3>Pizza napolitana</h3>
+                <p>Masa de pan con salsa de tomate, queso mozzarella, rodajas de tomate fresco y algo de orégano.</p>
+            </article><br>
+            <article>
+                <h3>Empanadas salteñas</h3>
+                <p>Masa rellena de carne cortada a cuchillo, con papa, cebolla, huevo y especias, cocida al horno.</p>
+            </article><br>
+            <article>
+                <h3>Tarta de jamón y queso</h3>
+                <p>Masa quebrada rellena con una mezcla cremosa de jamón, queso y huevo, horneada hasta dorarse.</p>
+            </article><br>
+            <article>
+                <h3>Asado criollo</h3>
+                <p>Variedad de cortes de carne vacuna cocinados a la parrilla, acompañados con chimichurri.</p>
+            </article><br>
+            <article>
+                <h3>Ñoquis de papa</h3>
+                <p>Suaves bolitas de papa y harina servidas con salsa de tomate casera y queso rallado.</p>
+            </article>
+        </section><hr>
+
+        <!-- Reservas -->
+        <section id="reserva">
+            <h2>Reservá tu mesa</h2>
+            <form id="form-reserva">
+                <fieldset>
+                    <legend>Datos de la reserva</legend>
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ejemplo: Leonel Messi"><br>
+
+                    <label for="email">Correo electrónico:</label><br>
+                    <input type="email" id="email" name="email" required placeholder="soymessi@mail.com"><br>
+
+                    <label for="fecha">Fecha:</label><br>
+                    <input type="date" id="fecha" name="fecha" required><br>
+
+                    <label for="hora">Hora:</label><br>
+                    <input type="time" id="hora" name="hora" required><br>
+
+                    <label for="personas">Cantidad de personas:</label><br>
+                    <input type="number" id="personas" name="personas" placeholder="0" min="1" max="20" required><br>
+
+                    <label for="comentarios">Comentarios adicionales:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="3"
+                        placeholder="Ej: Opciones vegetarianas o veganas, nivel de picante, etc."></textarea><br>
+                    <button type="submit">Reservar</button>
+                </fieldset>
+            </form>
+        </section><hr>
+
+        <!-- Nosotros -->
+        <aside id="nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>Somos un restaurante familiar con más de 20 años de experiencia, donde combinamos recetas caseras,
+            <br>ingredientes frescos y una atención cercana para que cada visita se sienta como estar en casa,
+            <br>además de estar ubicados en un país con comida a la que no se está acostumbrada.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 La Buena Mesa · Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
+
